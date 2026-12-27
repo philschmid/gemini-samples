@@ -80,6 +80,10 @@ This repository contains personal tiny samples, snippets and guides showcasing c
 
 4. **Run and modify:** Experiment with the code, tweak parameters, and integrate the snippets into your own projects.
 
+## Related Resources
+
+- [Gemini by Example](https://geminibyexample.com) - Hands-on, annotated Python examples for the Google Gemini API (`google-genai` SDK) and Interactions API.
+
 ## Contributing
 
 Contributions are welcome! If you have additional examples or improvements, please feel free to open a pull request or create an issue.
